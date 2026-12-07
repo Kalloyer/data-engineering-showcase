@@ -4,7 +4,7 @@ Case studies from my work in data engineering and solutions engineering: layered
 
 ## About this repository
 
-This is a documentation-only showcase, with no code, data, endpoints or schemas. It is not a reproducible implementation of any employer or client system, and client and product names are generalized. Every image is labeled by type: conceptual architecture, synthetic demonstration (a screen rebuilt with fictional data, not a screenshot), conceptual mockup or architecture proposal. Text inside the synthetic demonstrations and the mockup is in Portuguese.
+This is a documentation-only showcase, with no code, data, endpoints or schemas. It is not a reproducible implementation of any employer or client system, and client and product names are generalized. Every image is labeled by type: conceptual architecture, synthetic demonstration (a screen rebuilt with fictional data, not a screenshot), conceptual mockup or architecture proposal.
 
 ## Cases
 
