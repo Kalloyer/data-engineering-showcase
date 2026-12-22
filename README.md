@@ -11,7 +11,7 @@ This is a documentation-only showcase, with no code, data, endpoints or schemas.
 | Case | Focus | Type |
 |---|---|---|
 | [Real Estate Data Platform](cases/01-real-estate-data-platform.md) | Bronze, Silver and Gold pipeline, history and hierarchy, row-level security, executive Data App | Implementation (team project) |
-| [Healthcare Data Product](cases/02-healthcare-data-product.md) | Repeatable ingestion of public sources, dbt modeling, snapshots, API, Data App and container release | Implementation (predominantly my development) |
+| [Healthcare Data Product](cases/02-healthcare-data-product.md) | Repeatable ingestion of public sources, dbt modeling, snapshots, API, Data App and container release | Implementation — project I developed |
 | [Analytics Assistant](cases/03-analytics-assistant.md) | Chart rendering layer for an assistant's answers | Implementation (component) and conceptual mockup |
 | [Data Automation Architecture](cases/04-data-automation-architecture.md) | Automation of heterogeneous sources | Architecture proposal |
 

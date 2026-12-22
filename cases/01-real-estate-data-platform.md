@@ -21,11 +21,11 @@ A real estate sales and rental operation needed commercial indicators by unit, b
 
 ## My contribution
 
-**Individually:** the unit and broker/leader dashboards, built from scratch; the layered modeling, carried out under the team's technical guidance on how to develop it (guidance that does not transfer the authorship of the execution); a rewrite of the CSV loading routine for a data warehouse, focused on performance and transactional persistence; and, in the Data App, a visual user filter with tests, plus test coverage and CI.
+**Individually:** the unit and broker/leader dashboards, built from scratch; a rewrite of the CSV loading routine for a data warehouse, focused on performance and transactional persistence; and, in the Data App, a visual user filter with tests, plus test coverage and CI.
 
-**As part of shared work:** the reorganized pipeline dependency graph, diagnosis of source-spreadsheet errors, review of sales granularity, collection and attribution rules of the lead integration, and interface and integration components of the Data App.
+**Under the team's technical guidance:** I carried out layered data modeling (Bronze, Silver and Gold).
 
-**With the team:** the migration, integration of the rental sources, execution with dbt and Orchest, and release checks.
+**Shared with the team:** the reorganized pipeline dependency graph, diagnosis of source-spreadsheet errors, review of sales granularity, collection and attribution rules of the lead integration, and interface and integration components of the Data App; as well as the migration, integration of the rental sources, execution with dbt and Orchest, and release checks.
 
 ## Technologies
 

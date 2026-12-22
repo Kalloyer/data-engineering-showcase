@@ -1,6 +1,6 @@
 # Case 2: Healthcare Data Product
 
-**Type:** implementation, predominantly my development.
+**Type:** Implementation — project I developed.
 
 ## Context and objective
 
@@ -22,7 +22,9 @@ A client needed an analytical product to explore Brazilian public health data: t
 
 ## My contribution
 
-I was predominantly responsible for development, from ingestion and modeling to the Data App. I investigated CNES formats, acquisition and extraction, adapted ingestion by reference month and prepared the parameterized executor. I took part in validating the CFM collection. I implemented the controlled load of the official name reference, the data enrichment and the ten new entities. I built filters, visualizations, queries and profile relations in React, TypeScript and FastAPI, and authored pull requests for security hardening, snapshot auditing and versioning, the production release and promotion between environments. I also contributed to the pipeline migration and to client training.
+I developed the project, from ingestion and modeling to the Data App. I investigated CNES formats, acquisition and extraction, adapted ingestion by reference month and prepared the parameterized executor. I implemented the controlled load of the official name reference, the data enrichment and the ten new entities. I built filters, visualizations, queries and profile relations in React, TypeScript and FastAPI, and authored pull requests for security hardening, snapshot auditing and versioning, the production release and promotion between environments.
+
+**Collective contributions:** I took part in validating the CFM collection, and contributed to the pipeline migration and to client training.
 
 ## Technologies
 

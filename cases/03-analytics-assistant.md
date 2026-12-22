@@ -12,7 +12,9 @@ A chat front end with a chart renderer, fed by structured blocks that the answer
 
 ## My contribution
 
-I implemented and evolved the chart presentation layer: interpretation and normalization of chart blocks, routing to the visualization component, and handling of chart type and quantity. The components were integrated into the assistant's codebase.
+**Individually:** I implemented and evolved the chart presentation layer: interpretation and normalization of chart blocks, routing to the visualization component, and handling of chart type and quantity.
+
+**Collectively:** the components were integrated into the assistant's codebase.
 
 ## Technical decision
 
