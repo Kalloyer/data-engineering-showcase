@@ -25,7 +25,7 @@ A real estate sales and rental operation needed commercial indicators by unit, b
 
 **Under the team's technical guidance:** I carried out layered data modeling (Bronze, Silver and Gold).
 
-**Shared with the team:** the reorganized pipeline dependency graph, diagnosis of source-spreadsheet errors, review of sales granularity, collection and attribution rules of the lead integration, and interface and integration components of the Data App; as well as the migration, integration of the rental sources, execution with dbt and Orchest, and release checks.
+**Shared with the team:** the reorganized pipeline dependency graph, diagnosis of source-spreadsheet errors, review of sales granularity, collection and attribution rules of the lead integration, and interface and integration components of the Data App; as well as the migration, integration of the rental sources, running data pipelines with dbt and Orchest, and release checks.
 
 ## Technologies
 
